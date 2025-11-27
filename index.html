@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" style="border-radius: 20px;">
+    <title>Landing Page Lorenzo</title>
+  </head>
+  <body>
+    <div class="pagina">
+      <div class="topo">
+        <img src="avatar.jpg" alt="Foto Lorenzo Bergamim" />
+        <h3>@lorenzobergamim</h3>
+      </div>
+      <br />
+      <div class="meio">
+        <a
+          href="https://web.facebook.com/profile.php?id=61579230625684&locale=pt_BR"
+        >
+          <img src="image-facebook.png" alt="Facebook Lorenzo Bergamim" />
+        </a>
+        <a href="https://github.com/Lorenzo-devs">
+          <img src="image-github.png" alt="Git Hub Lorenzo Bergamim" />
+        </a>
+        <a href="https://www.instagram.com/lorenzobergamim/">
+          <img src="image-instagram.png" alt="Instagram Lorenzo Bergamim" />
+        </a>
+        <a href="https://www.linkedin.com/in/lorenzo-bergamim-29382a369/">
+          <img src="image-linkedin.png" alt="Linkedin Lorenzo Bergamim" />
+        </a>
+      </div>
+      <div class="final">
+        </button>
+        <button class="btn-menu" onclick="abrirModal('curriculo')">
+          Apresentação
+        </button>
+        <button class="btn-menu" onclick="abrirModal('sobre')">
+          Sobre mim
+        </button>
+        <button class="btn-menu" onclick="abrirModal('experiencias')">
+          Experências
+        </button>
+      </div>
+
+      <!-- Modais -->
+      <div id="curriculo" class="modal">
+        <div class="modal-content">
+          <span class="fechar" onclick="fecharModal('curriculo')">&times;</span>
+          <h2>Apresentação<output></output></h2>
+          <p>
+            Olá, me chamo Lorenzo atualmente tenho 14 anos de idade. Atualmente moro em São Paulo Capital, desde pequeno (7/8 anos) sempre gostei dessa parte de tecnologia e com muita vontade de aprender cada vez mais sobre essas tecnologias. Me indentifiquei mais com a parte front-end, portanto pretendo no futuro me tornar um Full-Stack.
+          </p>
+        </div>
+      </div>
+
+      <div id="sobre" class="modal">
+        <div class="modal-content">
+          <span class="fechar" onclick="fecharModal('sobre')">&times;</span>
+          <h2>Sobre mim</h2>
+          <p>Sou uma pessoa com interesse e vontade cada vez mais de aprender e entender sobre esse mundo da tecnologia e seus ramos, atualmente apenas faço alguns cursos para melhorar nessa parte e entender as linguagens.</p>
+        </div>
+      </div>
+
+      <div id="experiencias" class="modal">
+        <div class="modal-content">
+          <span class="fechar" onclick="fecharModal('experiencias')"
+            >&times;</span
+          >
+          <h2>Experências</h2>
+          <p>Quando comecei a estudar programação, me interessei pela parte front-end como dito anteriormente, iniciando com apenas o HTML e CSS, comecei em torno de 3 meses a estudar JavaScript e pretendo em breve iniciar no python para já começar a introdução do Back-End.</p>
+        </div>
+      </div>
+    </div>
+    <script>
+        
+        function abrirModal(id) {
+        document.getElementById(id).style.display = 'flex'
+      }
+
+      function fecharModal(id) {
+        document.getElementById(id).style.display = 'none'
+      }
+
+      window.onclick = function (event) {
+        if (event.target.classList.contains('modal')) {
+          event.target.style.display = 'none'
+        }
+      }
+
+    </script>
+  </body>
+</html>
